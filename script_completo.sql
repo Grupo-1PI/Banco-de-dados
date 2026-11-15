@@ -1,5 +1,5 @@
 DROP DATABASE IF exists taotenshin;
-CREATE DATABASE IF NOT EXISTS taotenshin;
+CREATE DATABASE IF NOT EXISTS taotenshin CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE taotenshin;
 
 CREATE TABLE IF NOT EXISTS cargo (
