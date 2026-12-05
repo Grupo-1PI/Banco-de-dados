@@ -390,6 +390,7 @@ INSERT INTO permissoes_cargo (fkPermissoes, fkCargo) VALUES
 (3, 1),
 (4, 1),
 (5, 1),
+(6, 1),  -- GERENCIAR_BACKUP
 
 -- Recepcionista: gestão operacional
 (2, 2),
