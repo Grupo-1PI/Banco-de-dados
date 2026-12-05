@@ -374,7 +374,8 @@ INSERT INTO permissoes (id, nome, descricao) VALUES
 (2, 'CRUD_AGENDAMENTO', 'Gerenciar agendamentos, agendas, especialidades, salas, serviços e status.'),
 (3, 'REALIZAR_ATENDIMENTO', 'Consultar informações do atendimento, registrar procedimentos e atualizar informações clínicas.'),
 (4, 'CRUD_CLIENTE', 'Cadastrar, consultar, atualizar e gerenciar informações cadastrais dos pacientes.'),
-(5, 'CRUD_DASHBOARD', 'Consultar indicadores operacionais, movimentações da agenda e relatórios da clínica.');
+(5, 'CRUD_DASHBOARD', 'Consultar indicadores operacionais, movimentações da agenda e relatórios da clínica.'),
+(6, 'GERENCIAR_BACKUP', 'Chamar backup do banco de dados');
 
 
 -- ============================================================
